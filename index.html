@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niyas PN | Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">&lt;NPN /&gt;</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="matrixCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span> Open to Opportunities
+      </div>
+      <h1>
+        Hi, I'm <span class="accent">Niyas PN</span>
+      </h1>
+      <div class="typewriter-wrap">
+        <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        B.Com Finance graduate pivoting into cybersecurity — with hands-on lab experience in
+        penetration testing, network reconnaissance, and SOC log analysis.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:niyaspn67@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/niyas-pn-aa538144a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/niyaspn67-gif" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 // About</span>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <i class="fas fa-user-shield"></i>
+            </div>
+          </div>
+          <div class="avatar-tags">
+            <span>Penetration Tester</span>
+            <span>SOC Analyst</span>
+            <span>Security Researcher</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm a <strong>B.Com Finance graduate</strong> from ELIMS College, Thrissur (University of Calicut)
+            who discovered a passion for cybersecurity and has been relentlessly building practical skills
+            since.
+          </p>
+          <p>
+            Trained through <strong>Offenso Hackers Academy's</strong> OSCP-focused program, I have hands-on
+            experience with web application testing, network reconnaissance, and SOC log analysis. My background
+            in finance gives me a unique perspective on risk assessment and analytical thinking.
+          </p>
+          <p>
+            I'm actively seeking an <strong>entry-level penetration testing or SOC analyst role</strong> where I can
+            contribute to securing systems while continuing to grow as a cybersecurity professional.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">OWASP</span>
+              <span class="stat-label">Top 10 Proficiency</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">1+</span>
+              <span class="stat-label">Security Project Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 // Skills</span>
+        <h2>Technical Arsenal</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-bug"></i></div>
+          <h3>Web Application Security</h3>
+          <div class="skill-tags">
+            <span>Burp Suite Professional</span>
+            <span>OWASP Top 10</span>
+            <span>Vulnerability Validation</span>
+            <span>Web App Testing</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-crosshairs"></i></div>
+          <h3>Penetration Testing</h3>
+          <div class="skill-tags">
+            <span>Metasploit Framework</span>
+            <span>SQLMap</span>
+            <span>WPScan</span>
+            <span>Vulnerability Assessment</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+          <h3>Network Security</h3>
+          <div class="skill-tags">
+            <span>Wireshark</span>
+            <span>Nmap</span>
+            <span>TCP/IP</span>
+            <span>Network Reconnaissance</span>
+            <span>Traffic Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Security Operations</h3>
+          <div class="skill-tags">
+            <span>Splunk</span>
+            <span>Wazuh</span>
+            <span>Log Analysis</span>
+            <span>Alert Investigation</span>
+            <span>SIEM</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Programming & Scripting</h3>
+          <div class="skill-tags">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-linux"></i></div>
+          <h3>Operating Systems</h3>
+          <div class="skill-tags">
+            <span>Kali Linux</span>
+            <span>Linux</span>
+            <span>Ubuntu</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 // Experience</span>
+        <h2>Training & Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Student Trainee</h3>
+              <span class="timeline-org">Offenso Hackers Academy</span>
+              <span class="timeline-date">2026</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Conducted authorized penetration tests on academy practice labs, running manual web application assessments to identify and validate <strong>OWASP Top 10</strong> vulnerabilities.</li>
+              <li>Analysed HTTP requests/responses in <strong>Burp Suite Professional</strong>; used SQLMap and WPScan in authorized assessments to confirm SQL injection and WordPress weaknesses.</li>
+              <li>Performed <strong>network reconnaissance</strong> and service enumeration, analysed network traffic and protocols in Wireshark.</li>
+              <li>Gained hands-on lab exposure to <strong>Splunk</strong> and <strong>Wazuh</strong>, performing security log analysis, alert review, and basic security event monitoring.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-dark" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 // Projects</span>
+        <h2>Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-satellite-dish"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/niyaspn67-gif" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-badge">Featured</div>
+          <h3>NetSecure</h3>
+          <p class="project-subtitle">Network Security Assessment & Reporting Tool</p>
+          <p class="project-desc">
+            A Python + Flask security assessment platform with authorized target validation,
+            private subnet host discovery, and TCP service enumeration using socket checks and Nmap.
+            Features a full dashboard for assets, scan history, and findings.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-check-circle"></i> Evidence-based findings with severity &amp; confidence ratings</li>
+            <li><i class="fas fa-check-circle"></i> Severity-weighted 0–100 security posture score</li>
+            <li><i class="fas fa-check-circle"></i> JSON report generation, input validation, non-shell Nmap execution</li>
+            <li><i class="fas fa-check-circle"></i> Remediation guidance for each finding</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>Nmap</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 // Certifications</span>
+        <h2>Certifications & Education</h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card in-progress">
+          <div class="cert-icon"><i class="fas fa-award"></i></div>
+          <div class="cert-body">
+            <div class="cert-status">In Progress</div>
+            <h3>CompTIA Security+</h3>
+            <p>CompTIA</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+          <div class="cert-body">
+            <div class="cert-status completed">Completed</div>
+            <h3>Offenso Certified Security Professional</h3>
+            <p>Offenso Hackers Academy</p>
+          </div>
+        </div>
+
+        <div class="cert-card edu">
+          <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="cert-body">
+            <div class="cert-status edu-tag">Education</div>
+            <h3>B.Com Finance</h3>
+            <p>ELIMS College, Thrissur | University of Calicut</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOFT SKILLS -->
+  <section class="section section-dark" id="softskills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 // Soft Skills</span>
+        <h2>Beyond the Terminal</h2>
+      </div>
+      <div class="soft-skills-wrap">
+        <div class="soft-skill"><i class="fas fa-brain"></i><span>Analytical Thinking</span></div>
+        <div class="soft-skill"><i class="fas fa-puzzle-piece"></i><span>Problem Solving</span></div>
+        <div class="soft-skill"><i class="fas fa-lightbulb"></i><span>Critical Thinking</span></div>
+        <div class="soft-skill"><i class="fas fa-eye"></i><span>Attention to Detail</span></div>
+        <div class="soft-skill"><i class="fas fa-file-alt"></i><span>Technical Report Writing</span></div>
+        <div class="soft-skill"><i class="fas fa-comments"></i><span>Communication</span></div>
+        <div class="soft-skill"><i class="fas fa-users"></i><span>Team Collaboration</span></div>
+        <div class="soft-skill"><i class="fas fa-sync-alt"></i><span>Adaptability</span></div>
+        <div class="soft-skill"><i class="fas fa-book-open"></i><span>Continuous Learning</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">07 // Contact</span>
+        <h2>Get In Touch</h2>
+      </div>
+      <div class="contact-wrap">
+        <p class="contact-desc">
+          I'm actively looking for entry-level penetration testing or SOC analyst roles.
+          If you have an opportunity or just want to connect, my inbox is always open!
+        </p>
+        <div class="contact-cards">
+          <a href="mailto:niyaspn67@gmail.com" class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span>niyaspn67@gmail.com</span>
+          </a>
+          <a href="tel:+919544115330" class="contact-card">
+            <i class="fas fa-phone"></i>
+            <span>+91 9544115330</span>
+          </a>
+          <a href="https://linkedin.com/in/niyas-pn-aa538144a" target="_blank" rel="noopener" class="contact-card">
+            <i class="fab fa-linkedin-in"></i>
+            <span>LinkedIn Profile</span>
+          </a>
+          <a href="https://github.com/niyaspn67-gif" target="_blank" rel="noopener" class="contact-card">
+            <i class="fab fa-github"></i>
+            <span>GitHub Profile</span>
+          </a>
+          <div class="contact-card location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Thrissur, Kerala, India</span>
+          </div>
+        </div>
+        <a href="mailto:niyaspn67@gmail.com" class="btn btn-primary btn-large">
+          <i class="fas fa-paper-plane"></i> Say Hello
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <span class="accent">Niyas PN</span></p>
+      <p class="footer-sub">Cybersecurity Enthusiast · Penetration Tester · SOC Analyst</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
